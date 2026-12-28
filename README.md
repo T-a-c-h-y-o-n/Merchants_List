@@ -1,6 +1,6 @@
 # Merchants List — Landing Page
 
-Static HTML site for **Merchants List**, a verified database of 2,238 U.S. dropshipping and Amazon FBA suppliers.
+Static HTML site for **Merchants List**, a verified database of 2,187 U.S. dropshipping and Amazon FBA suppliers.
 
 No build step, no dependencies — plain HTML/CSS/JS.
 
